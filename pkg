@@ -1,0 +1,4 @@
+#! /bin/bash
+cp -Rv ../pkgs/* ./config/package-lists/
+mkdir -p ./config/includes.chroot/etc/gdm3/
+cp ../files/gdm3-daemon.conf ./config/includes.chroot/etc/gdm3/daemon.conf
